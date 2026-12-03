@@ -1,0 +1,12 @@
+[09:26:24.799] REG_CREATE object="Software\OSiSP\Lab06\Student_104\Run_20261203_092624_792" result=OK code=0
+[09:26:24.806] REG_SET object="Item_0000" result=OK code=0
+[09:26:24.806] REG_SET object="Item_0001" result=OK code=0
+[09:26:24.807] REG_SET object="Item_0002" result=OK code=0
+[09:26:24.807] REG_SET object="Item_0003" result=OK code=0
+[09:26:24.807] REG_SET object="Item_0004" result=OK code=0
+[09:26:24.807] REG_SET object="Item_0005" result=OK code=0
+[09:26:24.807] REG_SET object="Item_0006" result=OK code=0
+[09:26:24.808] REG_SET object="Item_0007" result=OK code=0
+[09:26:24.808] REG_SET object="Item_0008" result=OK code=0
+[09:26:24.808] REG_SET object="Item_0009" result=OK code=0
+[09:26:24.809] BACKUP object="results\backup_20261203_092624_792.bin" result=OK code=0
